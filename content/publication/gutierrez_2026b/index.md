@@ -5,7 +5,7 @@ authors:
 - 'Daniel Manzano'
 - 'Carlos Pérez-Espigares'
 - 'Dolores Esteve'
-date: '2026-08-23'
+date: '2026-09-24'
 publishDate: '2026-09-24'
 publication_types:
 - 'article-journal'
