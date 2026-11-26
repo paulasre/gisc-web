@@ -4,7 +4,7 @@ authors:
 - 'Ricardo Gutiérrez'
 - 'Carlos Pérez-Espigares'
 - 'Yllari K. González-Koda'
-date: '2026-03-01'
+date: '2026-08-10'
 publishDate: '2026-08-10'
 publication_types:
 - 'article-journal'
