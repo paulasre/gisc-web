@@ -41,6 +41,9 @@ social:
   - icon: orcid
     icon_pack: fab
     link: https://orcid.org/0000-0001-9890-9367
+ - icon: globe
+    icon_pack: fas
+    link: 'https://josecuesta.github.io/'
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ''
